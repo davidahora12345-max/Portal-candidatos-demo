@@ -1,1 +1,152 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal de Oportunidades</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f4f4f4;
+ color:#292929;
+}
+header{
+ background:#c71920;
+ color:white;
+ padding:30px 15px;
+ text-align:center;
+}
+header h1{margin:0;font-size:27px}
+header p{margin-bottom:0}
+.aviso{
+ background:#fff0c7;
+ padding:13px;
+ text-align:center;
+ font-size:13px;
+}
+main{max-width:650px;margin:25px auto;padding:12px}
+.card{
+ background:white;
+ padding:23px;
+ border-radius:12px;
+ margin-bottom:20px;
+ box-shadow:0 3px 12px #0001;
+}
+h2{color:#c71920}
+label{
+ display:block;
+ font-weight:bold;
+ margin:15px 0 6px;
+}
+input,select{
+ width:100%;
+ padding:13px;
+ border:1px solid #ccc;
+ border-radius:7px;
+}
+button{
+ width:100%;
+ padding:14px;
+ background:#c71920;
+ color:white;
+ border:0;
+ border-radius:7px;
+ font-size:16px;
+ font-weight:bold;
+ margin-top:20px;
+}
+.rh{text-align:center}
+.avatar{
+ width:100px;height:100px;
+ border-radius:50%;
+ background:#eee;
+ display:grid;
+ place-items:center;
+ margin:auto;
+ font-size:40px;
+}
+footer{
+ text-align:center;
+ padding:20px;
+ color:#777;
+ font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>PORTAL DE OPORTUNIDADES</h1>
+<p>Cadastro demonstrativo de candidatos</p>
+</header>
+
+<div class="aviso">
+Projeto independente. Não representa a Nestlé nem seu RH oficial.
+</div>
+
+<main>
+<div class="card">
+<h2>Cadastro profissional</h2>
+<p>Conheça nosso formulário demonstrativo.</p>
+
+<form id="cadastro">
+
+<label>Nome completo</label>
+<input required placeholder="Seu nome">
+
+<label>E-mail</label>
+<input type="email" required placeholder="Seu e-mail">
+
+<label>Telefone</label>
+<input type="tel" placeholder="Seu telefone">
+
+<label>Cidade e estado</label>
+<input placeholder="Sua cidade">
+
+<label>Área de interesse</label>
+<select required>
+<option value="">Selecione</option>
+<option>Produção</option>
+<option>Logística</option>
+<option>Administrativo</option>
+<option>Vendas</option>
+<option>Outras áreas</option>
+</select>
+
+<hr style="margin:22px 0">
+
+<h3>Documentos</h3>
+<p>CPF, data de nascimento, foto, currículo e CNH não são coletados nesta demonstração.</p>
+
+<button type="submit">Testar formulário</button>
+<p id="resultado"></p>
+</form>
+</div>
+
+<div class="card rh">
+<h2>Atendimento</h2>
+<div class="avatar">👤</div>
+<h3>Equipe demonstrativa</h3>
+<p>Personagem ilustrativo. Não representa funcionário da Nestlé.</p>
+</div>
+</main>
+
+<footer>
+Projeto independente de demonstração.
+</footer>
+
+<script>
+document.getElementById("cadastro")
+.addEventListener("submit",function(e){
+ e.preventDefault();
+ document.getElementById("resultado").textContent=
+ "Teste concluído! Nenhum dado foi enviado ou armazenado.";
+});
+</script>
+
+</body>
+                            </html>
+                              
